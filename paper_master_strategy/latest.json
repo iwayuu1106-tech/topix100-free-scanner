@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-02T04:18:20.638716+00:00",
-  "as_of": "2026-12-02",
+  "generated_at_utc": "2026-12-03T08:55:51.271238+00:00",
+  "as_of": "2026-12-03",
   "mode": "PROVISIONAL_PAPER_ONLY",
   "source": "Yahoo Finance/yfinance",
   "strategy": "25/75 golden cross + initial 1ATR stop + exit next open after close < SMA20",
