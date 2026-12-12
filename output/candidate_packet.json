@@ -1,34 +1,9 @@
 {
   "status": "DATA_LAYER_PASS",
   "source": "Yahoo Finance via yfinance, same bulk method for every monitored stock",
-  "asof": "2026-12-10",
+  "asof": "2026-12-11",
   "universe_count": 99,
-  "candidate_count": 1,
-  "candidates": [
-    {
-      "code": "8309",
-      "asof": "2026-12-10",
-      "open": 1759.0,
-      "high": 1759.5,
-      "low": 1702.0,
-      "close": 1716.0,
-      "adj_close": 1716.0,
-      "volume": 14186900,
-      "sma25": 1685.14,
-      "sma75": 1704.4582112630208,
-      "sma75_5": 1706.166015625,
-      "macd": 3.09895877763347,
-      "signal": 3.5216149030585875,
-      "bb_plus2": 1784.7855799320864,
-      "bb_minus2": 1585.4944200679138,
-      "fresh_75_cross_up": true,
-      "fresh_macd_bull_cross": false,
-      "sma75_rising_5d": false,
-      "v1_2_candidate_state": "UNRESOLVED_UNTIL_AI_REVIEW",
-      "hypothetical_trigger_if_candidate_state_is_unique": 1704.5,
-      "hypothetical_initial_stop_if_filled": 1704.0,
-      "quantity": "UNRESOLVED_UNTIL_UP_COUNT_IS_UNIQUE"
-    }
-  ],
+  "candidate_count": 0,
+  "candidates": [],
   "warning": "Fresh 75MA cross is only the mechanical shortlist. v1.2 final BUY/WAIT/UNRESOLVED still requires the source-faithful AI review; no invented B-candidate or wave-count formula."
 }
