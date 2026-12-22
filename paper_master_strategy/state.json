@@ -1,13 +1,14 @@
 {
-  "position": null,
-  "pending_entry": {
+  "position": {
     "code": "9434",
     "signal_date": "2026-12-18",
-    "sma25": 240.94800048828125,
-    "sma75": 240.93200032552085,
-    "atr14": 4.185713631766183,
-    "turnover20_median": 17245266934.848022
+    "entry_date": "2026-12-22",
+    "entry_price": 250.0,
+    "shares": 700,
+    "initial_stop": 245.8142863682338,
+    "initial_risk_jpy": 2929.999542236328
   },
+  "pending_entry": null,
   "pending_exit": null,
   "completed_trades": 1,
   "paper_equity": 298685.6051147461
