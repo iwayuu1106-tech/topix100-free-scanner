@@ -1,17 +1,12 @@
 {
-  "generated_at_utc": "2026-12-22T14:55:47.992570+00:00",
-  "as_of": "2026-12-22",
+  "generated_at_utc": "2026-12-23T14:48:35.218964+00:00",
+  "as_of": "2026-12-23",
   "mode": "PROVISIONAL_PAPER_ONLY",
   "source": "Yahoo Finance/yfinance",
   "strategy": "25/75 golden cross + initial 1ATR stop + exit next open after close < SMA20",
   "paper_equity": 298685.6051147461,
   "completed_trades": 1,
-  "action": "PAPER_ENTERED",
-  "code": "9434",
-  "entry_price": 250.0,
-  "shares": 700,
-  "initial_stop": 245.8142863682338,
-  "initial_risk_jpy": 2929.999542236328,
+  "action": "HOLD",
   "position": {
     "code": "9434",
     "signal_date": "2026-12-18",
@@ -21,6 +16,7 @@
     "initial_stop": 245.8142863682338,
     "initial_risk_jpy": 2929.999542236328
   },
-  "close": 251.39999389648438,
-  "sma20": 241.05999984741212
+  "close": 250.89999389648438,
+  "sma20": 241.70999984741212,
+  "reason": "Close remains at/above SMA20"
 }
