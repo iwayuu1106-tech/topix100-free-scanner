@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-28T17:40:08.408147+00:00",
-  "as_of": "2026-12-25",
+  "generated_at_utc": "2026-12-29T15:43:42.387994+00:00",
+  "as_of": "2026-12-28",
   "mode": "PROVISIONAL_PAPER_ONLY",
   "source": "Yahoo Finance/yfinance",
   "strategy": "25/75 golden cross + initial 1ATR stop + exit next open after close < SMA20",
@@ -16,7 +16,7 @@
     "initial_stop": 245.8142863682338,
     "initial_risk_jpy": 2929.999542236328
   },
-  "close": 252.0,
-  "sma20": 243.44499969482422,
+  "close": 253.0,
+  "sma20": 244.45499954223632,
   "reason": "Close remains at/above SMA20"
 }
